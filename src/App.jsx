@@ -11,10 +11,10 @@ export default function App() {
     <BrowserRouter>
       <Routes>
         <Route path='/' element={<PageA />} />
-        <Route path='/pageA' element={<PageA />} />
-        <Route path='/pageB' element={<PageB />} />
-        <Route path='/pageC' element={<PageC />} />
-        <Route path='/pageD' element={<PageD />} />
+        <Route path='/PageA' element={<PageA />} />
+        <Route path='/PageB' element={<PageB />} />
+        <Route path='/PageC' element={<PageC />} />
+        <Route path='/PageD' element={<PageD />} />
 
 
       </Routes>
